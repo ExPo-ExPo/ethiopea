@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>EthioPea — Sell</title>
+  <link rel="stylesheet" href="sell.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="brand">
+      <a href="index.html">
+        <img class="logo" src="logo.png" alt="EthioPea logo" />
+      </a>
+      <div class="brand-text">
+        <a class="brand-title" href="index.html">EthioPea</a>
+        <div class="tagline">Sell with confidence</div>
+      </div>
+    </div>
+
+    <nav class="nav">
+      <ul class="nav-list">
+        <li><a href="buy.html">Buy</a></li>
+        <li><a href="sell.html" class="active">Sell</a></li>
+        <li><a href="rent.html">Rent</a></li>
+      </ul>
+
+      <div class="auth">
+        <a class="btn transparent" href="login.html">Login</a>
+        <a class="btn" href="signup.html">Sign up</a>
+      </div>
+    </nav>
+  </header>
+
+  <section class="page-hero">
+    <div class="hero-inner">
+      <h1 class="page-title">List your property for sale</h1>
+      <p class="page-sub">Fast, fair valuations and a simple process to get your property sold.</p>
+    </div>
+  </section>
+
+  <main class="main">
+    <section class="sell-grid">
+      <div class="sell-form">
+        <h2>Create a listing</h2>
+
+        <form action="#" method="post" onsubmit="return false;">
+          <label for="title">Listing title</label>
+          <input id="title" name="title" type="text" placeholder="3BHK family home in Sector X" required />
+
+          <label for="price">Expected price</label>
+          <input id="price" name="price" type="text" placeholder="₹ 50,00,000" required />
+
+          <label for="type">Property type</label>
+          <select id="type" name="type">
+            <option>Apartment</option>
+            <option>House</option>
+            <option>Studio</option>
+          </select>
+
+          <label for="desc">Short description</label>
+          <textarea id="desc" name="desc" rows="5" placeholder="Describe the property, highlights, and neighbourhood"></textarea>
+
+          <label for="images">Upload images</label>
+          <input id="images" name="images" type="file" accept="image/*" multiple />
+
+          <button class="btn submit" type="submit">Publish listing</button>
+        </form>
+      </div>
+
+      <aside class="sell-help">
+        <div class="sell-art">
+          <img src="logo.png" alt="EthioPea sell" />
+        </div>
+
+        <div class="tips">
+          <h4>Tips for a faster sale</h4>
+          <ul>
+            <li>Price realistically for your area</li>
+            <li>Use clear photos with good lighting</li>
+            <li>Highlight recent repairs or upgrades</li>
+            <li>Be available for viewings on weekends</li>
+          </ul>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-grid">
+        <div class="footer-section">
+          <h4>EthioPea</h4>
+          <p>Your trusted partner for real estate.</p>
+        </div>
+
+        <div class="footer-section">
+          <h4>Contact</h4>
+          <p>Email: info@ethiopea.com</p>
+          <p>Phone: +91 98765 43210</p>
+          <p>Gurugram, Haryana</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">© 2025 EthioPea. All rights reserved.</div>
+    </div>
+  </footer>
+
+</body>
+</html>

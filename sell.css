@@ -1,0 +1,268 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial;
+  font-size: 16px;
+  color: #111111;
+  background: #fbfdf9;
+}
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px;
+  background: #ffffff;
+  border-bottom: 1px solid #e9eef2;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.04);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo {
+  width: 56px;
+  height: 56px;
+  object-fit: cover;
+  border-radius: 8px;
+  box-shadow: 0 8px 24px rgba(18,143,110,0.08);
+}
+
+.brand-title {
+  font-weight: 700;
+  color: inherit;
+  text-decoration: none;
+  font-size: 18px;
+}
+
+.tagline {
+  font-size: 14px;
+  color: #55666c;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.nav-list {
+  display: flex;
+  list-style: none;
+  gap: 12px;
+}
+
+.nav-list a {
+  text-decoration: none;
+  padding: 8px 10px;
+  border-radius: 6px;
+  color: #128f6e;
+  font-weight: 600;
+  transition: background 0.18s;
+}
+
+.nav-list a.active {
+  background: rgba(18,143,110,0.10);
+}
+
+.auth {
+  display: flex;
+  gap: 8px;
+}
+
+.btn {
+  background: #128f6e;
+  color: #ffffff;
+  padding: 8px 14px;
+  border-radius: 8px;
+  text-decoration: none;
+  display: inline-block;
+  border: none;
+  cursor: pointer;
+}
+
+.btn.transparent {
+  background: transparent;
+  color: #128f6e;
+  border: 1px solid rgba(18,143,110,0.08);
+}
+
+.page-hero {
+  padding: 28px 16px;
+  text-align: center;
+  background: linear-gradient(180deg, rgba(18,143,110,0.03), transparent);
+}
+
+.hero-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.page-title {
+  font-size: 32px;
+  color: #128f6e;
+  margin-bottom: 8px;
+}
+
+.page-sub {
+  color: #5c6f63;
+  margin-bottom: 18px;
+}
+
+.main {
+  max-width: 1100px;
+  margin: 18px auto;
+  padding: 0 16px;
+}
+
+.sell-grid {
+  display: grid;
+  grid-template-columns: 1fr 420px;
+  gap: 28px;
+  align-items: start;
+}
+
+.sell-form {
+  background: #ffffff;
+  padding: 18px;
+  border-radius: 10px;
+  box-shadow: 0 10px 30px rgba(10,10,10,0.04);
+}
+
+.sell-form h2 {
+  color: #128f6e;
+  margin-bottom: 12px;
+  font-size: 22px;
+}
+
+.sell-form label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 14px;
+  color: #222222;
+}
+
+.sell-form input,
+.sell-form select,
+.sell-form textarea {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #dddddd;
+  margin-bottom: 12px;
+  font-size: 15px;
+}
+
+.sell-form input[type="file"] {
+  padding: 6px;
+}
+
+.btn.submit {
+  background: #128f6e;
+  color: #fff;
+  padding: 12px 16px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.sell-help {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.sell-art img {
+  width: 100%;
+  border-radius: 10px;
+  box-shadow: 0 10px 30px rgba(10,10,10,0.06);
+  object-fit: cover;
+}
+
+.tips h4 {
+  color: #128f6e;
+  margin-bottom: 8px;
+}
+
+.tips ul {
+  list-style: disc;
+  margin-left: 18px;
+  color: #333333;
+}
+
+.tips li {
+  margin-bottom: 8px;
+  line-height: 1.45;
+  font-size: 14px;
+}
+
+.site-footer {
+  width: 100%;
+  background: #ffffff;
+  padding: 18px 0;
+  border-top: 1px solid #e0e0e0;
+  box-shadow: 0 -2px 8px rgba(0,0,0,0.06);
+}
+
+.footer-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.footer-grid {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.footer-section h4 {
+  color: #128f6e;
+  font-size: 16px;
+  margin-bottom: 4px;
+}
+
+.footer-section p {
+  color: #333333;
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 10px;
+  font-size: 13px;
+  color: #6b7280;
+}
+
+@media (max-width: 980px) {
+  .sell-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .site-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .logo {
+    width: 48px;
+    height: 48px;
+  }
+}
